@@ -1,0 +1,6 @@
+query_id,predicted_solution,top_5_case_ids
+query_1,pidana penjara ,"case_007, case_003, case_006, case_011, case_015"
+query_2,pidana penjara selama 1 (satu) tahun dan denda sebesar ,"case_030, case_029, case_013, case_007, case_006"
+query_3,pidana penjara ,"case_007, case_028, case_006, case_025, case_015"
+query_4,pidana penjara ,"case_007, case_011, case_015, case_003, case_006"
+query_5,pidana penjara selama 2,"case_015, case_028, case_025, case_006, case_007"

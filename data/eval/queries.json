@@ -1,0 +1,22 @@
+[
+    {
+        "query": "penangkapan ikan menggunakan alat tangkap yang dilarang",
+        "ground_truth": "case_001"
+    },
+    {
+        "query": "penggunaan alat tangkap yang merusak sumber daya ikan",
+        "ground_truth": "case_005"
+    },
+    {
+        "query": "melakukan penangkapan ikan tanpa izin yang sah",
+        "ground_truth": "case_010"
+    },
+    {
+        "query": "menggunakan kapal untuk menangkap ikan secara ilegal",
+        "ground_truth": "case_015"
+    },
+    {
+        "query": "pelanggaran aturan penangkapan ikan di wilayah perairan indonesia",
+        "ground_truth": "case_020"
+    }
+]
